@@ -1,11 +1,22 @@
-# displayz
+<h1 align="center">displayz</h1>
 
-[![MIT License](https://img.shields.io/crates/l/displayz)](https://choosealicense.com/licenses/mit/) [![Continuous Integration](https://github.com/michidk/displayz/actions/workflows/ci.yaml/badge.svg)](https://github.com/michidk/displayz/actions/workflows/ci.yaml) [![rust docs](https://docs.rs/displayz/badge.svg)](https://docs.rs/displayz/latest/displayz/) [![Crates.io](https://img.shields.io/crates/v/displayz)](https://crates.io/crates/displayz)
-[![Chocolatey](https://img.shields.io/chocolatey/v/displayz?include_prereleases)](https://community.chocolatey.org/packages/displayz)
+<p align="center">
+  A CLI tool and library to control display settings on Windows, written in Rust.
+</p>
 
-A CLI tool and library to control display settings on Windows written in Rust.
+<p align="center">
+  <a href="#installation">Install</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="https://docs.rs/displayz/latest/displayz/">Rust API</a>
+</p>
 
-<p align="center"><a href="#installation">Install</a> · <a href="#usage">Usage</a> · <a href="https://docs.rs/displayz/latest/displayz/">Rust API</a></p>
+<p align="center">
+  <a href="https://choosealicense.com/licenses/mit/"><img src="https://img.shields.io/crates/l/displayz" alt="MIT License"></a>
+  <a href="https://github.com/michidk/displayz/actions/workflows/ci.yaml"><img src="https://github.com/michidk/displayz/actions/workflows/ci.yaml/badge.svg" alt="Continuous Integration"></a>
+  <a href="https://docs.rs/displayz/latest/displayz/"><img src="https://docs.rs/displayz/badge.svg" alt="rust docs"></a>
+  <a href="https://crates.io/crates/displayz"><img src="https://img.shields.io/crates/v/displayz" alt="Crates.io"></a>
+  <a href="https://community.chocolatey.org/packages/displayz"><img src="https://img.shields.io/chocolatey/v/displayz?include_prereleases" alt="Chocolatey"></a>
+</p>
 
 ## Installation
 
