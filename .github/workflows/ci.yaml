@@ -50,6 +50,7 @@ jobs:
 
   lints:
     name: Lints
+    # renovate: datasource=github-runners depName=ubuntu
     runs-on: windows-latest
     steps:
       - name: Checkout sources
